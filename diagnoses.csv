@@ -1,0 +1,801 @@
+diagnosis_id,admission_id,disease,severity
+D0001,A0001,Accident Trauma,Mild
+D0002,A0002,Burns,Mild
+D0003,A0003,Poisoning,Mild
+D0004,A0004,Accident Trauma,Moderate
+D0005,A0005,Knee Replacement,Moderate
+D0006,A0006,Poisoning,Moderate
+D0007,A0007,Epilepsy,Critical
+D0008,A0008,Pneumonia,Severe
+D0009,A0009,Parkinson,Critical
+D0010,A0010,Lung Cancer,Moderate
+D0011,A0011,Poisoning,Critical
+D0012,A0012,Migraine,Moderate
+D0013,A0013,Colon Cancer,Severe
+D0014,A0014,Slip Disc,Severe
+D0015,A0015,Burns,Critical
+D0016,A0016,Anemia,Severe
+D0017,A0017,Breast Cancer,Moderate
+D0018,A0018,Angina,Severe
+D0019,A0019,Malnutrition,Critical
+D0020,A0020,Anemia,Critical
+D0021,A0021,Pneumonia,Mild
+D0022,A0022,Blood Cancer,Mild
+D0023,A0023,Poisoning,Severe
+D0024,A0024,Typhoid,Severe
+D0025,A0025,Epilepsy,Moderate
+D0026,A0026,Malnutrition,Mild
+D0027,A0027,Burns,Moderate
+D0028,A0028,Heart Attack,Mild
+D0029,A0029,Angina,Severe
+D0030,A0030,Diabetes,Moderate
+D0031,A0031,Blood Cancer,Severe
+D0032,A0032,Arthritis,Moderate
+D0033,A0033,Blood Cancer,Severe
+D0034,A0034,Stroke,Critical
+D0035,A0035,Arrhythmia,Mild
+D0036,A0036,Blood Cancer,Critical
+D0037,A0037,Breast Cancer,Critical
+D0038,A0038,Fracture,Severe
+D0039,A0039,Pneumonia,Critical
+D0040,A0040,Heart Attack,Mild
+D0041,A0041,Burns,Severe
+D0042,A0042,Angina,Critical
+D0043,A0043,Lung Cancer,Moderate
+D0044,A0044,Stroke,Critical
+D0045,A0045,Typhoid,Severe
+D0046,A0046,Heart Attack,Severe
+D0047,A0047,Dengue,Severe
+D0048,A0048,Epilepsy,Moderate
+D0049,A0049,Typhoid,Critical
+D0050,A0050,Angina,Mild
+D0051,A0051,Poisoning,Critical
+D0052,A0052,Migraine,Critical
+D0053,A0053,Poisoning,Moderate
+D0054,A0054,Blood Cancer,Mild
+D0055,A0055,Asthma,Mild
+D0056,A0056,Shock,Severe
+D0057,A0057,Fracture,Critical
+D0058,A0058,Knee Replacement,Moderate
+D0059,A0059,Breast Cancer,Critical
+D0060,A0060,Diabetes,Critical
+D0061,A0061,Colon Cancer,Moderate
+D0062,A0062,Arrhythmia,Moderate
+D0063,A0063,Typhoid,Severe
+D0064,A0064,Parkinson,Severe
+D0065,A0065,Accident Trauma,Mild
+D0066,A0066,Asthma,Critical
+D0067,A0067,Slip Disc,Severe
+D0068,A0068,Dengue,Severe
+D0069,A0069,Burns,Mild
+D0070,A0070,Heart Failure,Moderate
+D0071,A0071,Malnutrition,Critical
+D0072,A0072,Epilepsy,Critical
+D0073,A0073,Accident Trauma,Moderate
+D0074,A0074,Diabetes,Severe
+D0075,A0075,Epilepsy,Mild
+D0076,A0076,Heart Attack,Mild
+D0077,A0077,Arrhythmia,Moderate
+D0078,A0078,Heart Failure,Mild
+D0079,A0079,Heart Failure,Mild
+D0080,A0080,Slip Disc,Critical
+D0081,A0081,Asthma,Mild
+D0082,A0082,Migraine,Moderate
+D0083,A0083,Poisoning,Moderate
+D0084,A0084,Burns,Critical
+D0085,A0085,Arrhythmia,Mild
+D0086,A0086,Anemia,Mild
+D0087,A0087,Heart Failure,Moderate
+D0088,A0088,Stroke,Severe
+D0089,A0089,Dengue,Severe
+D0090,A0090,Lung Cancer,Critical
+D0091,A0091,Accident Trauma,Mild
+D0092,A0092,Angina,Severe
+D0093,A0093,Slip Disc,Mild
+D0094,A0094,Accident Trauma,Severe
+D0095,A0095,Knee Replacement,Moderate
+D0096,A0096,Colon Cancer,Mild
+D0097,A0097,Malnutrition,Critical
+D0098,A0098,Lung Cancer,Moderate
+D0099,A0099,Arthritis,Critical
+D0100,A0100,Typhoid,Mild
+D0101,A0101,Poisoning,Severe
+D0102,A0102,Heart Failure,Critical
+D0103,A0103,Parkinson,Moderate
+D0104,A0104,Accident Trauma,Severe
+D0105,A0105,Hypertension,Severe
+D0106,A0106,Burns,Moderate
+D0107,A0107,Burns,Mild
+D0108,A0108,Heart Failure,Critical
+D0109,A0109,Fracture,Severe
+D0110,A0110,Epilepsy,Moderate
+D0111,A0111,Burns,Critical
+D0112,A0112,Arthritis,Mild
+D0113,A0113,Anemia,Moderate
+D0114,A0114,Colon Cancer,Moderate
+D0115,A0115,Arthritis,Critical
+D0116,A0116,Blood Cancer,Severe
+D0117,A0117,Colon Cancer,Moderate
+D0118,A0118,Dengue,Moderate
+D0119,A0119,Arrhythmia,Moderate
+D0120,A0120,Hypertension,Moderate
+D0121,A0121,Parkinson,Moderate
+D0122,A0122,Breast Cancer,Severe
+D0123,A0123,Typhoid,Mild
+D0124,A0124,Arthritis,Severe
+D0125,A0125,Arthritis,Mild
+D0126,A0126,Hypertension,Critical
+D0127,A0127,Asthma,Severe
+D0128,A0128,Parkinson,Severe
+D0129,A0129,Arrhythmia,Moderate
+D0130,A0130,Heart Attack,Moderate
+D0131,A0131,Arrhythmia,Mild
+D0132,A0132,Hypertension,Moderate
+D0133,A0133,Epilepsy,Moderate
+D0134,A0134,Typhoid,Severe
+D0135,A0135,Lung Cancer,Critical
+D0136,A0136,Diabetes,Critical
+D0137,A0137,Heart Failure,Moderate
+D0138,A0138,Knee Replacement,Critical
+D0139,A0139,Colon Cancer,Moderate
+D0140,A0140,Dengue,Moderate
+D0141,A0141,Arrhythmia,Mild
+D0142,A0142,Shock,Mild
+D0143,A0143,Heart Failure,Critical
+D0144,A0144,Arthritis,Moderate
+D0145,A0145,Poisoning,Mild
+D0146,A0146,Arrhythmia,Critical
+D0147,A0147,Knee Replacement,Severe
+D0148,A0148,Parkinson,Moderate
+D0149,A0149,Angina,Critical
+D0150,A0150,Fracture,Critical
+D0151,A0151,Hypertension,Critical
+D0152,A0152,Heart Attack,Mild
+D0153,A0153,Knee Replacement,Critical
+D0154,A0154,Fracture,Moderate
+D0155,A0155,Anemia,Mild
+D0156,A0156,Asthma,Mild
+D0157,A0157,Dengue,Severe
+D0158,A0158,Parkinson,Critical
+D0159,A0159,Malnutrition,Severe
+D0160,A0160,Angina,Moderate
+D0161,A0161,Parkinson,Severe
+D0162,A0162,Fracture,Moderate
+D0163,A0163,Parkinson,Critical
+D0164,A0164,Pneumonia,Mild
+D0165,A0165,Poisoning,Moderate
+D0166,A0166,Knee Replacement,Critical
+D0167,A0167,Malnutrition,Critical
+D0168,A0168,Pneumonia,Moderate
+D0169,A0169,Shock,Moderate
+D0170,A0170,Parkinson,Mild
+D0171,A0171,Heart Failure,Severe
+D0172,A0172,Arthritis,Mild
+D0173,A0173,Heart Attack,Mild
+D0174,A0174,Shock,Severe
+D0175,A0175,Accident Trauma,Critical
+D0176,A0176,Arrhythmia,Critical
+D0177,A0177,Shock,Mild
+D0178,A0178,Arrhythmia,Severe
+D0179,A0179,Dengue,Moderate
+D0180,A0180,Epilepsy,Moderate
+D0181,A0181,Accident Trauma,Critical
+D0182,A0182,Slip Disc,Severe
+D0183,A0183,Shock,Severe
+D0184,A0184,Poisoning,Mild
+D0185,A0185,Breast Cancer,Moderate
+D0186,A0186,Fracture,Severe
+D0187,A0187,Typhoid,Critical
+D0188,A0188,Knee Replacement,Critical
+D0189,A0189,Fracture,Critical
+D0190,A0190,Diabetes,Moderate
+D0191,A0191,Knee Replacement,Critical
+D0192,A0192,Colon Cancer,Critical
+D0193,A0193,Typhoid,Mild
+D0194,A0194,Arthritis,Severe
+D0195,A0195,Epilepsy,Mild
+D0196,A0196,Arrhythmia,Moderate
+D0197,A0197,Fracture,Severe
+D0198,A0198,Typhoid,Moderate
+D0199,A0199,Heart Attack,Severe
+D0200,A0200,Blood Cancer,Mild
+D0201,A0201,Typhoid,Mild
+D0202,A0202,Angina,Moderate
+D0203,A0203,Arrhythmia,Severe
+D0204,A0204,Arthritis,Critical
+D0205,A0205,Heart Failure,Mild
+D0206,A0206,Typhoid,Severe
+D0207,A0207,Blood Cancer,Severe
+D0208,A0208,Knee Replacement,Mild
+D0209,A0209,Knee Replacement,Mild
+D0210,A0210,Blood Cancer,Critical
+D0211,A0211,Breast Cancer,Mild
+D0212,A0212,Heart Failure,Severe
+D0213,A0213,Asthma,Moderate
+D0214,A0214,Arrhythmia,Mild
+D0215,A0215,Heart Attack,Mild
+D0216,A0216,Anemia,Severe
+D0217,A0217,Knee Replacement,Severe
+D0218,A0218,Heart Failure,Severe
+D0219,A0219,Poisoning,Critical
+D0220,A0220,Colon Cancer,Critical
+D0221,A0221,Diabetes,Moderate
+D0222,A0222,Migraine,Moderate
+D0223,A0223,Stroke,Mild
+D0224,A0224,Fracture,Critical
+D0225,A0225,Heart Attack,Moderate
+D0226,A0226,Angina,Critical
+D0227,A0227,Typhoid,Severe
+D0228,A0228,Malnutrition,Moderate
+D0229,A0229,Typhoid,Moderate
+D0230,A0230,Malnutrition,Severe
+D0231,A0231,Stroke,Severe
+D0232,A0232,Malnutrition,Severe
+D0233,A0233,Lung Cancer,Mild
+D0234,A0234,Burns,Severe
+D0235,A0235,Knee Replacement,Mild
+D0236,A0236,Arrhythmia,Moderate
+D0237,A0237,Slip Disc,Severe
+D0238,A0238,Shock,Critical
+D0239,A0239,Lung Cancer,Moderate
+D0240,A0240,Anemia,Moderate
+D0241,A0241,Parkinson,Severe
+D0242,A0242,Anemia,Critical
+D0243,A0243,Pneumonia,Severe
+D0244,A0244,Hypertension,Mild
+D0245,A0245,Dengue,Severe
+D0246,A0246,Malnutrition,Mild
+D0247,A0247,Poisoning,Severe
+D0248,A0248,Stroke,Severe
+D0249,A0249,Asthma,Moderate
+D0250,A0250,Knee Replacement,Moderate
+D0251,A0251,Pneumonia,Severe
+D0252,A0252,Heart Failure,Mild
+D0253,A0253,Heart Failure,Critical
+D0254,A0254,Stroke,Critical
+D0255,A0255,Epilepsy,Severe
+D0256,A0256,Shock,Severe
+D0257,A0257,Breast Cancer,Severe
+D0258,A0258,Breast Cancer,Mild
+D0259,A0259,Slip Disc,Mild
+D0260,A0260,Breast Cancer,Mild
+D0261,A0261,Shock,Mild
+D0262,A0262,Angina,Moderate
+D0263,A0263,Arthritis,Severe
+D0264,A0264,Angina,Severe
+D0265,A0265,Burns,Moderate
+D0266,A0266,Typhoid,Moderate
+D0267,A0267,Epilepsy,Mild
+D0268,A0268,Anemia,Critical
+D0269,A0269,Fracture,Mild
+D0270,A0270,Hypertension,Mild
+D0271,A0271,Pneumonia,Severe
+D0272,A0272,Shock,Mild
+D0273,A0273,Stroke,Severe
+D0274,A0274,Fracture,Severe
+D0275,A0275,Poisoning,Severe
+D0276,A0276,Breast Cancer,Moderate
+D0277,A0277,Malnutrition,Severe
+D0278,A0278,Hypertension,Critical
+D0279,A0279,Pneumonia,Severe
+D0280,A0280,Epilepsy,Moderate
+D0281,A0281,Hypertension,Mild
+D0282,A0282,Typhoid,Mild
+D0283,A0283,Epilepsy,Severe
+D0284,A0284,Hypertension,Severe
+D0285,A0285,Dengue,Severe
+D0286,A0286,Breast Cancer,Moderate
+D0287,A0287,Stroke,Severe
+D0288,A0288,Heart Failure,Critical
+D0289,A0289,Accident Trauma,Moderate
+D0290,A0290,Fracture,Critical
+D0291,A0291,Heart Attack,Mild
+D0292,A0292,Colon Cancer,Mild
+D0293,A0293,Lung Cancer,Critical
+D0294,A0294,Parkinson,Moderate
+D0295,A0295,Anemia,Severe
+D0296,A0296,Blood Cancer,Severe
+D0297,A0297,Breast Cancer,Mild
+D0298,A0298,Colon Cancer,Moderate
+D0299,A0299,Pneumonia,Critical
+D0300,A0300,Fracture,Critical
+D0301,A0301,Slip Disc,Critical
+D0302,A0302,Shock,Moderate
+D0303,A0303,Breast Cancer,Moderate
+D0304,A0304,Slip Disc,Severe
+D0305,A0305,Shock,Moderate
+D0306,A0306,Migraine,Severe
+D0307,A0307,Shock,Critical
+D0308,A0308,Accident Trauma,Mild
+D0309,A0309,Asthma,Mild
+D0310,A0310,Malnutrition,Critical
+D0311,A0311,Asthma,Moderate
+D0312,A0312,Burns,Severe
+D0313,A0313,Arthritis,Mild
+D0314,A0314,Anemia,Mild
+D0315,A0315,Burns,Mild
+D0316,A0316,Blood Cancer,Critical
+D0317,A0317,Angina,Critical
+D0318,A0318,Poisoning,Moderate
+D0319,A0319,Poisoning,Critical
+D0320,A0320,Knee Replacement,Mild
+D0321,A0321,Hypertension,Moderate
+D0322,A0322,Angina,Critical
+D0323,A0323,Blood Cancer,Moderate
+D0324,A0324,Poisoning,Mild
+D0325,A0325,Angina,Mild
+D0326,A0326,Knee Replacement,Severe
+D0327,A0327,Fracture,Critical
+D0328,A0328,Dengue,Severe
+D0329,A0329,Shock,Mild
+D0330,A0330,Typhoid,Critical
+D0331,A0331,Malnutrition,Critical
+D0332,A0332,Stroke,Mild
+D0333,A0333,Poisoning,Moderate
+D0334,A0334,Heart Attack,Moderate
+D0335,A0335,Arthritis,Critical
+D0336,A0336,Malnutrition,Critical
+D0337,A0337,Colon Cancer,Moderate
+D0338,A0338,Breast Cancer,Severe
+D0339,A0339,Heart Failure,Severe
+D0340,A0340,Colon Cancer,Severe
+D0341,A0341,Lung Cancer,Mild
+D0342,A0342,Anemia,Moderate
+D0343,A0343,Hypertension,Mild
+D0344,A0344,Blood Cancer,Mild
+D0345,A0345,Stroke,Severe
+D0346,A0346,Lung Cancer,Severe
+D0347,A0347,Pneumonia,Moderate
+D0348,A0348,Shock,Critical
+D0349,A0349,Blood Cancer,Critical
+D0350,A0350,Angina,Critical
+D0351,A0351,Knee Replacement,Moderate
+D0352,A0352,Poisoning,Critical
+D0353,A0353,Breast Cancer,Moderate
+D0354,A0354,Angina,Severe
+D0355,A0355,Colon Cancer,Moderate
+D0356,A0356,Slip Disc,Moderate
+D0357,A0357,Arrhythmia,Mild
+D0358,A0358,Fracture,Mild
+D0359,A0359,Arrhythmia,Critical
+D0360,A0360,Colon Cancer,Moderate
+D0361,A0361,Stroke,Moderate
+D0362,A0362,Shock,Critical
+D0363,A0363,Parkinson,Moderate
+D0364,A0364,Anemia,Critical
+D0365,A0365,Shock,Critical
+D0366,A0366,Burns,Moderate
+D0367,A0367,Epilepsy,Critical
+D0368,A0368,Stroke,Critical
+D0369,A0369,Poisoning,Severe
+D0370,A0370,Anemia,Severe
+D0371,A0371,Accident Trauma,Mild
+D0372,A0372,Colon Cancer,Severe
+D0373,A0373,Fracture,Critical
+D0374,A0374,Heart Attack,Moderate
+D0375,A0375,Burns,Critical
+D0376,A0376,Fracture,Mild
+D0377,A0377,Dengue,Critical
+D0378,A0378,Typhoid,Severe
+D0379,A0379,Typhoid,Severe
+D0380,A0380,Stroke,Critical
+D0381,A0381,Colon Cancer,Critical
+D0382,A0382,Burns,Critical
+D0383,A0383,Slip Disc,Severe
+D0384,A0384,Malnutrition,Moderate
+D0385,A0385,Typhoid,Severe
+D0386,A0386,Migraine,Mild
+D0387,A0387,Knee Replacement,Moderate
+D0388,A0388,Heart Attack,Severe
+D0389,A0389,Pneumonia,Severe
+D0390,A0390,Shock,Mild
+D0391,A0391,Epilepsy,Mild
+D0392,A0392,Heart Failure,Severe
+D0393,A0393,Breast Cancer,Severe
+D0394,A0394,Heart Failure,Severe
+D0395,A0395,Typhoid,Mild
+D0396,A0396,Epilepsy,Moderate
+D0397,A0397,Angina,Severe
+D0398,A0398,Dengue,Severe
+D0399,A0399,Poisoning,Critical
+D0400,A0400,Dengue,Mild
+D0401,A0401,Migraine,Mild
+D0402,A0402,Poisoning,Moderate
+D0403,A0403,Shock,Critical
+D0404,A0404,Colon Cancer,Moderate
+D0405,A0405,Angina,Moderate
+D0406,A0406,Arrhythmia,Severe
+D0407,A0407,Pneumonia,Severe
+D0408,A0408,Heart Attack,Mild
+D0409,A0409,Arthritis,Critical
+D0410,A0410,Parkinson,Critical
+D0411,A0411,Heart Failure,Critical
+D0412,A0412,Diabetes,Critical
+D0413,A0413,Angina,Critical
+D0414,A0414,Blood Cancer,Moderate
+D0415,A0415,Angina,Mild
+D0416,A0416,Blood Cancer,Critical
+D0417,A0417,Anemia,Severe
+D0418,A0418,Pneumonia,Mild
+D0419,A0419,Hypertension,Critical
+D0420,A0420,Blood Cancer,Severe
+D0421,A0421,Heart Failure,Severe
+D0422,A0422,Pneumonia,Severe
+D0423,A0423,Anemia,Critical
+D0424,A0424,Epilepsy,Moderate
+D0425,A0425,Hypertension,Moderate
+D0426,A0426,Hypertension,Mild
+D0427,A0427,Accident Trauma,Mild
+D0428,A0428,Lung Cancer,Critical
+D0429,A0429,Fracture,Mild
+D0430,A0430,Colon Cancer,Severe
+D0431,A0431,Breast Cancer,Severe
+D0432,A0432,Malnutrition,Moderate
+D0433,A0433,Lung Cancer,Mild
+D0434,A0434,Typhoid,Mild
+D0435,A0435,Breast Cancer,Mild
+D0436,A0436,Accident Trauma,Mild
+D0437,A0437,Arrhythmia,Critical
+D0438,A0438,Arrhythmia,Mild
+D0439,A0439,Epilepsy,Severe
+D0440,A0440,Blood Cancer,Critical
+D0441,A0441,Lung Cancer,Critical
+D0442,A0442,Burns,Critical
+D0443,A0443,Burns,Severe
+D0444,A0444,Poisoning,Mild
+D0445,A0445,Blood Cancer,Mild
+D0446,A0446,Knee Replacement,Critical
+D0447,A0447,Hypertension,Mild
+D0448,A0448,Malnutrition,Severe
+D0449,A0449,Arthritis,Critical
+D0450,A0450,Lung Cancer,Critical
+D0451,A0451,Poisoning,Critical
+D0452,A0452,Arthritis,Critical
+D0453,A0453,Typhoid,Moderate
+D0454,A0454,Knee Replacement,Moderate
+D0455,A0455,Heart Attack,Critical
+D0456,A0456,Migraine,Mild
+D0457,A0457,Fracture,Mild
+D0458,A0458,Stroke,Severe
+D0459,A0459,Knee Replacement,Mild
+D0460,A0460,Angina,Moderate
+D0461,A0461,Accident Trauma,Mild
+D0462,A0462,Shock,Severe
+D0463,A0463,Arrhythmia,Severe
+D0464,A0464,Knee Replacement,Mild
+D0465,A0465,Angina,Critical
+D0466,A0466,Anemia,Critical
+D0467,A0467,Heart Attack,Moderate
+D0468,A0468,Lung Cancer,Critical
+D0469,A0469,Parkinson,Mild
+D0470,A0470,Hypertension,Severe
+D0471,A0471,Heart Failure,Critical
+D0472,A0472,Fracture,Mild
+D0473,A0473,Malnutrition,Severe
+D0474,A0474,Typhoid,Critical
+D0475,A0475,Migraine,Moderate
+D0476,A0476,Dengue,Mild
+D0477,A0477,Shock,Moderate
+D0478,A0478,Heart Failure,Critical
+D0479,A0479,Stroke,Severe
+D0480,A0480,Knee Replacement,Mild
+D0481,A0481,Angina,Moderate
+D0482,A0482,Breast Cancer,Mild
+D0483,A0483,Poisoning,Mild
+D0484,A0484,Poisoning,Critical
+D0485,A0485,Colon Cancer,Mild
+D0486,A0486,Hypertension,Critical
+D0487,A0487,Angina,Mild
+D0488,A0488,Accident Trauma,Severe
+D0489,A0489,Pneumonia,Severe
+D0490,A0490,Typhoid,Critical
+D0491,A0491,Typhoid,Moderate
+D0492,A0492,Colon Cancer,Moderate
+D0493,A0493,Breast Cancer,Mild
+D0494,A0494,Accident Trauma,Moderate
+D0495,A0495,Colon Cancer,Mild
+D0496,A0496,Asthma,Mild
+D0497,A0497,Dengue,Moderate
+D0498,A0498,Typhoid,Moderate
+D0499,A0499,Typhoid,Severe
+D0500,A0500,Fracture,Critical
+D0501,A0501,Epilepsy,Mild
+D0502,A0502,Stroke,Mild
+D0503,A0503,Angina,Moderate
+D0504,A0504,Heart Attack,Moderate
+D0505,A0505,Asthma,Severe
+D0506,A0506,Angina,Severe
+D0507,A0507,Fracture,Moderate
+D0508,A0508,Slip Disc,Moderate
+D0509,A0509,Pneumonia,Moderate
+D0510,A0510,Heart Failure,Mild
+D0511,A0511,Accident Trauma,Severe
+D0512,A0512,Breast Cancer,Critical
+D0513,A0513,Breast Cancer,Severe
+D0514,A0514,Arthritis,Critical
+D0515,A0515,Epilepsy,Mild
+D0516,A0516,Arrhythmia,Mild
+D0517,A0517,Knee Replacement,Moderate
+D0518,A0518,Stroke,Critical
+D0519,A0519,Lung Cancer,Mild
+D0520,A0520,Pneumonia,Moderate
+D0521,A0521,Fracture,Severe
+D0522,A0522,Shock,Critical
+D0523,A0523,Epilepsy,Moderate
+D0524,A0524,Breast Cancer,Severe
+D0525,A0525,Anemia,Critical
+D0526,A0526,Diabetes,Moderate
+D0527,A0527,Lung Cancer,Moderate
+D0528,A0528,Shock,Mild
+D0529,A0529,Slip Disc,Severe
+D0530,A0530,Colon Cancer,Mild
+D0531,A0531,Breast Cancer,Moderate
+D0532,A0532,Typhoid,Mild
+D0533,A0533,Heart Failure,Moderate
+D0534,A0534,Asthma,Moderate
+D0535,A0535,Migraine,Mild
+D0536,A0536,Breast Cancer,Mild
+D0537,A0537,Diabetes,Critical
+D0538,A0538,Anemia,Moderate
+D0539,A0539,Breast Cancer,Mild
+D0540,A0540,Accident Trauma,Severe
+D0541,A0541,Slip Disc,Moderate
+D0542,A0542,Colon Cancer,Severe
+D0543,A0543,Migraine,Critical
+D0544,A0544,Fracture,Mild
+D0545,A0545,Fracture,Moderate
+D0546,A0546,Dengue,Mild
+D0547,A0547,Anemia,Mild
+D0548,A0548,Heart Attack,Moderate
+D0549,A0549,Colon Cancer,Severe
+D0550,A0550,Shock,Moderate
+D0551,A0551,Malnutrition,Moderate
+D0552,A0552,Lung Cancer,Severe
+D0553,A0553,Breast Cancer,Mild
+D0554,A0554,Epilepsy,Critical
+D0555,A0555,Diabetes,Critical
+D0556,A0556,Poisoning,Mild
+D0557,A0557,Asthma,Critical
+D0558,A0558,Fracture,Critical
+D0559,A0559,Breast Cancer,Moderate
+D0560,A0560,Knee Replacement,Moderate
+D0561,A0561,Colon Cancer,Severe
+D0562,A0562,Diabetes,Critical
+D0563,A0563,Diabetes,Severe
+D0564,A0564,Slip Disc,Moderate
+D0565,A0565,Heart Failure,Moderate
+D0566,A0566,Pneumonia,Mild
+D0567,A0567,Blood Cancer,Moderate
+D0568,A0568,Fracture,Critical
+D0569,A0569,Knee Replacement,Critical
+D0570,A0570,Dengue,Severe
+D0571,A0571,Arrhythmia,Severe
+D0572,A0572,Diabetes,Moderate
+D0573,A0573,Arthritis,Mild
+D0574,A0574,Knee Replacement,Critical
+D0575,A0575,Dengue,Critical
+D0576,A0576,Knee Replacement,Severe
+D0577,A0577,Pneumonia,Critical
+D0578,A0578,Diabetes,Moderate
+D0579,A0579,Heart Failure,Critical
+D0580,A0580,Breast Cancer,Moderate
+D0581,A0581,Heart Attack,Critical
+D0582,A0582,Pneumonia,Mild
+D0583,A0583,Shock,Mild
+D0584,A0584,Colon Cancer,Critical
+D0585,A0585,Shock,Mild
+D0586,A0586,Asthma,Critical
+D0587,A0587,Breast Cancer,Mild
+D0588,A0588,Accident Trauma,Critical
+D0589,A0589,Dengue,Moderate
+D0590,A0590,Hypertension,Severe
+D0591,A0591,Poisoning,Mild
+D0592,A0592,Pneumonia,Critical
+D0593,A0593,Migraine,Moderate
+D0594,A0594,Asthma,Mild
+D0595,A0595,Angina,Critical
+D0596,A0596,Breast Cancer,Critical
+D0597,A0597,Epilepsy,Severe
+D0598,A0598,Colon Cancer,Mild
+D0599,A0599,Accident Trauma,Critical
+D0600,A0600,Migraine,Mild
+D0601,A0601,Burns,Critical
+D0602,A0602,Burns,Moderate
+D0603,A0603,Stroke,Severe
+D0604,A0604,Stroke,Severe
+D0605,A0605,Accident Trauma,Mild
+D0606,A0606,Shock,Severe
+D0607,A0607,Colon Cancer,Mild
+D0608,A0608,Heart Failure,Severe
+D0609,A0609,Poisoning,Mild
+D0610,A0610,Breast Cancer,Moderate
+D0611,A0611,Hypertension,Moderate
+D0612,A0612,Accident Trauma,Critical
+D0613,A0613,Dengue,Moderate
+D0614,A0614,Migraine,Severe
+D0615,A0615,Malnutrition,Critical
+D0616,A0616,Malnutrition,Mild
+D0617,A0617,Lung Cancer,Severe
+D0618,A0618,Burns,Critical
+D0619,A0619,Anemia,Mild
+D0620,A0620,Parkinson,Severe
+D0621,A0621,Asthma,Severe
+D0622,A0622,Fracture,Moderate
+D0623,A0623,Knee Replacement,Mild
+D0624,A0624,Heart Attack,Critical
+D0625,A0625,Breast Cancer,Severe
+D0626,A0626,Fracture,Mild
+D0627,A0627,Arrhythmia,Severe
+D0628,A0628,Pneumonia,Moderate
+D0629,A0629,Knee Replacement,Moderate
+D0630,A0630,Diabetes,Mild
+D0631,A0631,Slip Disc,Critical
+D0632,A0632,Dengue,Critical
+D0633,A0633,Migraine,Critical
+D0634,A0634,Parkinson,Mild
+D0635,A0635,Migraine,Moderate
+D0636,A0636,Pneumonia,Mild
+D0637,A0637,Poisoning,Severe
+D0638,A0638,Asthma,Severe
+D0639,A0639,Heart Failure,Critical
+D0640,A0640,Colon Cancer,Critical
+D0641,A0641,Burns,Moderate
+D0642,A0642,Malnutrition,Moderate
+D0643,A0643,Slip Disc,Moderate
+D0644,A0644,Colon Cancer,Severe
+D0645,A0645,Malnutrition,Mild
+D0646,A0646,Epilepsy,Severe
+D0647,A0647,Migraine,Critical
+D0648,A0648,Diabetes,Moderate
+D0649,A0649,Blood Cancer,Moderate
+D0650,A0650,Arthritis,Moderate
+D0651,A0651,Epilepsy,Moderate
+D0652,A0652,Heart Attack,Mild
+D0653,A0653,Malnutrition,Moderate
+D0654,A0654,Shock,Severe
+D0655,A0655,Migraine,Moderate
+D0656,A0656,Diabetes,Mild
+D0657,A0657,Hypertension,Severe
+D0658,A0658,Arrhythmia,Severe
+D0659,A0659,Asthma,Moderate
+D0660,A0660,Hypertension,Mild
+D0661,A0661,Heart Attack,Critical
+D0662,A0662,Parkinson,Moderate
+D0663,A0663,Colon Cancer,Severe
+D0664,A0664,Arrhythmia,Mild
+D0665,A0665,Burns,Severe
+D0666,A0666,Parkinson,Severe
+D0667,A0667,Dengue,Critical
+D0668,A0668,Hypertension,Mild
+D0669,A0669,Colon Cancer,Mild
+D0670,A0670,Poisoning,Mild
+D0671,A0671,Slip Disc,Mild
+D0672,A0672,Colon Cancer,Moderate
+D0673,A0673,Shock,Severe
+D0674,A0674,Accident Trauma,Severe
+D0675,A0675,Accident Trauma,Moderate
+D0676,A0676,Poisoning,Severe
+D0677,A0677,Diabetes,Mild
+D0678,A0678,Pneumonia,Critical
+D0679,A0679,Stroke,Critical
+D0680,A0680,Arrhythmia,Critical
+D0681,A0681,Heart Failure,Mild
+D0682,A0682,Burns,Critical
+D0683,A0683,Breast Cancer,Critical
+D0684,A0684,Migraine,Critical
+D0685,A0685,Migraine,Mild
+D0686,A0686,Migraine,Severe
+D0687,A0687,Slip Disc,Severe
+D0688,A0688,Knee Replacement,Mild
+D0689,A0689,Epilepsy,Critical
+D0690,A0690,Shock,Critical
+D0691,A0691,Hypertension,Moderate
+D0692,A0692,Colon Cancer,Critical
+D0693,A0693,Breast Cancer,Mild
+D0694,A0694,Breast Cancer,Moderate
+D0695,A0695,Burns,Critical
+D0696,A0696,Slip Disc,Mild
+D0697,A0697,Parkinson,Mild
+D0698,A0698,Pneumonia,Critical
+D0699,A0699,Hypertension,Critical
+D0700,A0700,Dengue,Critical
+D0701,A0701,Arthritis,Moderate
+D0702,A0702,Breast Cancer,Critical
+D0703,A0703,Blood Cancer,Critical
+D0704,A0704,Fracture,Severe
+D0705,A0705,Heart Failure,Critical
+D0706,A0706,Angina,Moderate
+D0707,A0707,Accident Trauma,Mild
+D0708,A0708,Dengue,Severe
+D0709,A0709,Migraine,Critical
+D0710,A0710,Typhoid,Severe
+D0711,A0711,Asthma,Moderate
+D0712,A0712,Angina,Moderate
+D0713,A0713,Accident Trauma,Mild
+D0714,A0714,Migraine,Critical
+D0715,A0715,Lung Cancer,Severe
+D0716,A0716,Asthma,Critical
+D0717,A0717,Hypertension,Critical
+D0718,A0718,Stroke,Severe
+D0719,A0719,Pneumonia,Severe
+D0720,A0720,Epilepsy,Mild
+D0721,A0721,Arthritis,Severe
+D0722,A0722,Asthma,Moderate
+D0723,A0723,Migraine,Moderate
+D0724,A0724,Lung Cancer,Severe
+D0725,A0725,Migraine,Critical
+D0726,A0726,Malnutrition,Mild
+D0727,A0727,Migraine,Severe
+D0728,A0728,Typhoid,Moderate
+D0729,A0729,Breast Cancer,Mild
+D0730,A0730,Poisoning,Severe
+D0731,A0731,Heart Failure,Severe
+D0732,A0732,Malnutrition,Severe
+D0733,A0733,Stroke,Severe
+D0734,A0734,Diabetes,Mild
+D0735,A0735,Arthritis,Severe
+D0736,A0736,Malnutrition,Critical
+D0737,A0737,Anemia,Severe
+D0738,A0738,Arthritis,Mild
+D0739,A0739,Arthritis,Moderate
+D0740,A0740,Epilepsy,Moderate
+D0741,A0741,Fracture,Critical
+D0742,A0742,Anemia,Mild
+D0743,A0743,Stroke,Moderate
+D0744,A0744,Typhoid,Critical
+D0745,A0745,Heart Failure,Severe
+D0746,A0746,Migraine,Moderate
+D0747,A0747,Asthma,Severe
+D0748,A0748,Poisoning,Severe
+D0749,A0749,Heart Attack,Mild
+D0750,A0750,Poisoning,Moderate
+D0751,A0751,Breast Cancer,Moderate
+D0752,A0752,Blood Cancer,Moderate
+D0753,A0753,Breast Cancer,Moderate
+D0754,A0754,Lung Cancer,Critical
+D0755,A0755,Fracture,Mild
+D0756,A0756,Pneumonia,Critical
+D0757,A0757,Colon Cancer,Mild
+D0758,A0758,Arrhythmia,Mild
+D0759,A0759,Heart Attack,Mild
+D0760,A0760,Parkinson,Mild
+D0761,A0761,Malnutrition,Mild
+D0762,A0762,Heart Attack,Severe
+D0763,A0763,Accident Trauma,Mild
+D0764,A0764,Fracture,Moderate
+D0765,A0765,Arthritis,Moderate
+D0766,A0766,Migraine,Mild
+D0767,A0767,Heart Attack,Moderate
+D0768,A0768,Blood Cancer,Severe
+D0769,A0769,Hypertension,Moderate
+D0770,A0770,Poisoning,Mild
+D0771,A0771,Lung Cancer,Mild
+D0772,A0772,Epilepsy,Moderate
+D0773,A0773,Heart Failure,Moderate
+D0774,A0774,Stroke,Mild
+D0775,A0775,Dengue,Critical
+D0776,A0776,Migraine,Moderate
+D0777,A0777,Shock,Mild
+D0778,A0778,Arthritis,Severe
+D0779,A0779,Anemia,Critical
+D0780,A0780,Epilepsy,Moderate
+D0781,A0781,Anemia,Mild
+D0782,A0782,Malnutrition,Mild
+D0783,A0783,Knee Replacement,Mild
+D0784,A0784,Poisoning,Critical
+D0785,A0785,Blood Cancer,Severe
+D0786,A0786,Pneumonia,Mild
+D0787,A0787,Blood Cancer,Critical
+D0788,A0788,Pneumonia,Critical
+D0789,A0789,Burns,Critical
+D0790,A0790,Burns,Critical
+D0791,A0791,Diabetes,Critical
+D0792,A0792,Malnutrition,Critical
+D0793,A0793,Dengue,Mild
+D0794,A0794,Angina,Severe
+D0795,A0795,Breast Cancer,Mild
+D0796,A0796,Colon Cancer,Mild
+D0797,A0797,Shock,Critical
+D0798,A0798,Pneumonia,Mild
+D0799,A0799,Poisoning,Critical
+D0800,A0800,Parkinson,Mild
