@@ -38,33 +38,6 @@ CREATE TABLE billing (
 
 USE hospital_db;
 
-LOAD DATA LOCAL INFILE 'C:/Users/jangi/Desktop/HealthCare_SQL/patients.csv'
-INTO TABLE patients
-FIELDS TERMINATED BY ','
-ENCLOSED BY '"'
-LINES TERMINATED BY '\n'
-IGNORE 1 ROWS;
-
-LOAD DATA LOCAL INFILE 'C:/Users/jangi/Desktop/HealthCare_SQL/admissions.csv'
-INTO TABLE admissions
-FIELDS TERMINATED BY ','
-ENCLOSED BY '"'
-LINES TERMINATED BY '\n'
-IGNORE 1 ROWS;
-
-LOAD DATA LOCAL INFILE 'C:/Users/jangi/Desktop/HealthCare_SQL/diagnoses.csv'
-INTO TABLE diagnoses
-FIELDS TERMINATED BY ','
-ENCLOSED BY '"'
-LINES TERMINATED BY '\n'
-IGNORE 1 ROWS;
-
-LOAD DATA LOCAL INFILE 'C:/Users/jangi/Desktop/HealthCare_SQL/billing.csv'
-INTO TABLE billing
-FIELDS TERMINATED BY ','
-ENCLOSED BY '"'
-LINES TERMINATED BY '\n'
-IGNORE 1 ROWS;
 
 
 SELECT COUNT(*) FROM patients;    -- should show 500
